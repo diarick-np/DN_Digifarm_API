@@ -1,6 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
-using DN_Digifarm_API.Entites.DN_Digifarm;
+using DN_Digifarm_API.Entities.DN_Digifarm;
 using Microsoft.EntityFrameworkCore;
 
 namespace DN_Digifarm_API.Contexts;
@@ -57,6 +57,13 @@ public partial class DigifarmDbContext : DbContext
                 .HasMaxLength(50)
                 .IsUnicode(false)
                 .HasColumnName("phone");
+            entity.Property(e => e.UpdatedBy)
+                .HasMaxLength(100)
+                .IsUnicode(false)
+                .HasColumnName("updatedBy");
+            entity.Property(e => e.UpdatedDate)
+                .HasColumnType("datetime")
+                .HasColumnName("updatedDate");
         });
 
         modelBuilder.Entity<UserToken>(entity =>

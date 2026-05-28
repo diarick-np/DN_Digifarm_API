@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace DN_Digifarm_API.Entites.DN_Digifarm;
+namespace DN_Digifarm_API.Entities.DN_Digifarm;
 
 public partial class UserToken
 {
